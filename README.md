@@ -69,20 +69,6 @@ Sou estudante de **Informática para Internet** no IFSP-Salto, apaixonado por cr
 
 ---
 
-## 📊 Estatísticas GitHub
-
-<div align="center">
-  
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=vitor518&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=vitor518&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=vitor518&theme=tokyonight&hide_border=true)
-
-</div>
-
----
-
 ## 💡 O Que Me Define
 
 ```typescript
@@ -100,9 +86,9 @@ const vitor = {
 ## 🎯 Experiência & Impacto
 
 - 🔨 **Desenvolvedor Freelancer:** Sites, landing pages e sistemas web completos
-- 🌍 **Projeto de Extensão:** Membro ativo do "Banco de Cidadania" (IFSP)
-- 🎤 **Congressos Acadêmicos:** Participação em CONICT e Comtecid
-- 🤝 **Impacto Social:** Contribuição para 70+ pessoas através do projeto Casa da Mulher
+- 🌍 **Projeto de Extensão:** Membro do "Banca da Ciência" (IFSP)
+- 🎤 **Congressos Acadêmicos:** Participação em CONICT(2023 e 2024) e Conemac(2024)
+- 🤝 **Impacto Social:** Contribuição para 70+ pessoas através do projeto Casa da Mulher, CRAS, EJA em parceria com o Banca da Ciência 
 
 ---
 
